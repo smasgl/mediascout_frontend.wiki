@@ -22,3 +22,15 @@ The easiest way to setup tailwind with svelte is using the svelte-tailwind adder
 npx svelte-add@latest tailwindcss
 npm install
 ```
+Add the custom app colors (theme) to the tailwind.config.cjs file.
+```cjs
+  theme: {
+    colors: {
+      primary: "#212121",
+      secondary: "#313131",
+      background: "#101010",
+      accent: "#53aedd",
+      text: "#eeeeee"
+    }
+  }
+```
